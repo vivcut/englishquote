@@ -325,148 +325,161 @@
     <script>
         // Quote database
         const quotes = [
-    // TIER 1: ESSENTIAL - Work for ANY question
     {
         quote: "\"All Russia is our orchard.\"",
         speaker: "– Trofimov, Act 2.",
-        analysis: "The ultimate thematic statement. Expands symbol from personal memory to national critique. Shows revolutionary idealism vs. aristocratic paralysis.",
-        themes: ["Symbolism", "Theme", "Social Change"]
+        analysis: "This line shows how the orchard symbolizes all of Russia, critiquing the aristocracy for valuing nostalgic beauty over practical progress, which will lead to their inevitable downfall.",
+        themes: ["Symbolism", "Social Change", "National Critique"]
     },
     {
         quote: "\"The cherry orchard is now mine! Mine!\"",
         speaker: "– Lopakhin, Act 3.",
-        analysis: "Climax of social change. New money seizes power from old aristocracy. Lopakhin's triumphant yet conflicted moment of historical revenge.",
-        themes: ["Climax", "Social Change", "Conflict"]
+        analysis: "This moment shows the climax of social change, where the practical merchant class seizes power from the sentimental aristocracy, highlighting the violent triumph of capitalism over tradition.",
+        themes: ["Climax", "Social Change", "Capitalism"]
     },
-    {
-        quote: "Sound of a breaking string.",
-        speaker: "– Stage Direction, Act 2 & 4.",
-        analysis: "Poetic symbol of an era ending. Mysterious, mournful sound representing the inevitable collapse of the old way of life.",
-        themes: ["Symbolism", "Mood", "Fate"]
-    },
-    {
-        quote: "Sound of an axe on cherry trees.",
-        speaker: "– Final moment, Act 4.",
-        analysis: "Brutal reality of change. The final, practical destruction of the past. Contrasts with poetic 'breaking string'—harsh reality vs. melancholy.",
-        themes: ["Symbolism", "Finality", "Change"]
-    },
-
-    // TIER 2: CHARACTER-DEFINING QUOTES
     {
         quote: "\"Oh, my childhood, my innocence!\"",
         speaker: "– Ranevsky, Act 1.",
-        analysis: "Ranevsky's defining nostalgia. Escapes present problems by retreating into idealized past. Shows emotional paralysis.",
-        themes: ["Nostalgia", "Character", "Paralysis"]
+        analysis: "This line shows Ranevsky's crippling nostalgia, where she escapes present problems by retreating into an idealized past instead of facing reality.",
+        themes: ["Nostalgia", "Escape", "Character Flaw"]
     },
     {
         quote: "\"Dear, respected bookcase! I salute you!\"",
         speaker: "– Gayev, Act 1.",
-        analysis: "Epitome of aristocratic absurdity. Addresses furniture instead of taking action. Shows complete detachment from reality.",
-        themes: ["Absurdity", "Paralysis", "Comedy"]
+        analysis: "This absurd speech shows the aristocracy's complete detachment from reality, where they address furniture instead of solving their actual problems.",
+        themes: ["Absurdity", "Detachment", "Comedy"]
     },
     {
         quote: "\"We've bought the estate where my grandfather and father were slaves.\"",
         speaker: "– Lopakhin, Act 3.",
-        analysis: "Personal triumph as historical revenge. Shows Lopakhin's complex motivation—not just business, but cathartic social reversal.",
-        themes: ["Social Revenge", "Character Depth", "History"]
+        analysis: "This line shows the personal revenge in social change, where Lopakhin's purchase represents not just business success but historical justice for his family.",
+        themes: ["Historical Justice", "Social Revenge", "Character Motivation"]
     },
     {
         quote: "\"Life has slipped by as if I'd never lived.\"",
         speaker: "– Firs, Act 4.",
-        analysis: "Human cost of change. The abandoned feudal servant represents wasted lives in the social upheaval. Adds tragedy to comedy.",
-        themes: ["Human Cost", "Pathos", "Feudalism"]
+        analysis: "This shows the human cost of social change, where the loyal servant is abandoned by the new order, representing wasted lives in the transition.",
+        themes: ["Human Cost", "Abandonment", "Pathos"]
     },
     {
         quote: "\"I've been wasting my life!\"",
         speaker: "– Varya, Act 4.",
-        analysis: "Sacrifice without reward. Varya embodies the practical manager whose life is consumed by others' irresponsibility.",
+        analysis: "This shows the unfulfilled sacrifice of the practical caretaker, whose life was spent managing others' chaos without personal reward.",
         themes: ["Sacrifice", "Unfulfillment", "Gender Roles"]
     },
-
-    // TIER 3: THEMATIC & PRACTICAL QUOTES
     {
         quote: "\"You must grow poppies or build villas, or you'll be lost.\"",
         speaker: "– Lopakhin, Act 1.",
-        analysis: "Practical solution ignored. Central dramatic irony—clear advice rejected due to sentimental attachment.",
-        themes: ["Practicality", "Dramatic Irony", "Solutions"]
+        analysis: "This shows the clear, practical solution that the aristocracy ignores, highlighting the central dramatic irony of their situation.",
+        themes: ["Practical Advice", "Dramatic Irony", "Solutions"]
     },
     {
         quote: "\"We must stop admiring ourselves. We must work.\"",
         speaker: "– Trofimov, Act 2.",
-        analysis: "Intellectual critique of aristocracy. Calls for productive action over self-indulgent nostalgia.",
-        themes: ["Critique", "Work Ethic", "Progress"]
+        analysis: "This shows the intellectual critique of Russian inaction, calling for productive labor over self-indulgent nostalgia.",
+        themes: ["Critique", "Work Ethic", "Intellectualism"]
     },
     {
         quote: "\"If there's anything of interest in the whole province, it's our cherry orchard.\"",
         speaker: "– Gayev, Act 1.",
-        analysis: "Aristocratic blindness. Values sentimental prestige over economic reality. Direct cause of ruin.",
-        themes: ["Blindness", "Pride", "Economics"]
+        analysis: "This shows the aristocracy's blindness to economics, valuing sentimental prestige over financial reality.",
+        themes: ["Economic Blindness", "Sentimentality", "Pride"]
     },
     {
         quote: "\"Why, why didn't you listen to me?\"",
         speaker: "– Lopakhin, Act 4.",
-        analysis: "Frustration of the practical man. Lopakhin's lament highlights the avoidable tragedy—they chose sentiment over survival.",
+        analysis: "This shows the frustration of the practical man whose good advice was ignored, making the tragedy avoidable.",
         themes: ["Frustration", "Avoidable Tragedy", "Communication"]
     },
     {
         quote: "\"All, all white! Oh, my orchard!\"",
         speaker: "– Ranevsky, Act 1.",
-        analysis: "Pure aesthetic appreciation. Sees only beauty, not liability. Emotional, impractical response typical of her class.",
-        themes: ["Beauty", "Impracticality", "Emotion"]
+        analysis: "This shows pure aesthetic appreciation without practical consideration, valuing beauty over survival.",
+        themes: ["Aestheticism", "Impracticality", "Beauty"]
     },
     {
         quote: "\"Oh, my sins! I've thrown money about like a madwoman.\"",
         speaker: "– Ranevsky, Act 1.",
-        analysis: "Self-awareness without change. Admits financial irresponsibility but continues the same behavior.",
-        themes: ["Self-Awareness", "Irresponsibility", "Character Flaw"]
+        analysis: "This shows self-awareness without change, admitting financial irresponsibility while continuing the same behavior.",
+        themes: ["Self-Awareness", "Irresponsibility", "Character"]
     },
     {
         quote: "\"My father was a peasant… white waistcoat and brown shoes.\"",
         speaker: "– Lopakhin, Act 1.",
-        analysis: "Social climbing and awkwardness. Lopakhin's insecure attempt at refinement shows his between-worlds status.",
-        themes: ["Social Class", "Insecurity", "Appearance"]
+        analysis: "This shows social insecurity, where Lopakhin's awkward refinement reveals his uncomfortable position between classes.",
+        themes: ["Social Insecurity", "Class Tension", "Appearance"]
     },
     {
         quote: "\"Mankind marches on towards the highest truth.\"",
         speaker: "– Trofimov, Act 2.",
-        analysis: "Idealistic but vague progress. Trofimov's intellectual optimism contrasts with practical realities.",
-        themes: ["Idealism", "Progress", "Intellectualism"]
+        analysis: "This shows vague intellectual idealism that contrasts with practical action, highlighting the gap between theory and reality.",
+        themes: ["Idealism", "Intellectualism", "Progress"]
     },
     {
-        quote: "\"I love this house… without the cherry orchard my life has no meaning.\"",
+        quote: "\"I love this house… without the cherry orchard im nothing.\"",
         speaker: "– Ranevsky, Act 1.",
-        analysis: "Selective nostalgia. Willing to lose the practical asset (orchard) but cling to the memory (house). Illogical sentiment.",
-        themes: ["Selective Memory", "Sentiment", "Illogic"]
+        analysis: "This shows illogical sentimentality, willing to lose the valuable asset but cling to the empty memory.",
+        themes: ["Sentimentality", "Illogic", "Memory"]
     },
     {
         quote: "\"I feel as if I'd never seen the walls before.\"",
         speaker: "– Lopakhin, Act 3.",
-        analysis: "New perspective of ownership. Seeing familiar things differently after social transformation. Power changes perception.",
+        analysis: "This shows how ownership changes perception, seeing familiar things anew after social transformation.",
         themes: ["Ownership", "Perspective", "Transformation"]
     },
     {
         quote: "\"In the old days… they used to dry the cherries…\"",
         speaker: "– Firs, Act 1.",
-        analysis: "Nostalgia for practical past. Contrasts with current ornamental use—once productive, now decorative.",
-        themes: ["Productive Past", "Memory", "Tradition"]
+        analysis: "This shows nostalgia for practical productivity, contrasting the ornamental present with the useful past.",
+        themes: ["Productive Past", "Tradition", "Memory"]
     },
     {
         quote: "\"You're simply a neat, incompetent creature.\"",
         speaker: "– Trofimov to Lopakhin, Act 4.",
-        analysis: "Intellectual scorn for practical man. Shows conflict between ideals (Trofimov) and practical action (Lopakhin).",
-        themes: ["Class Conflict", "Ideals vs Action", "Scorn"]
+        analysis: "This shows intellectual contempt for practical success, revealing the conflict between ideals and action.",
+        themes: ["Intellectual Contempt", "Class Conflict", "Ideals vs Action"]
     },
     {
         quote: "\"I'm always doing things, looking after things.\"",
         speaker: "– Varya, Act 1.",
-        analysis: "The practical manager. Varya's constant activity contrasts with others' paralysis. Unappreciated labor.",
-        themes: ["Practical Labor", "Gender Roles", "Unseen Work"]
+        analysis: "This shows unappreciated practical labor, highlighting the invisible work that sustains the household.",
+        themes: ["Practical Labor", "Unseen Work", "Gender"]
     },
     {
         quote: "\"The cherry orchard is mentioned in the Encyclopaedia.\"",
         speaker: "– Gayev, Act 1.",
-        analysis: "Academic over practical value. Finds prestige in reference books rather than addressing real-world crisis.",
-        themes: ["Academic Value", "Prestige", "Detachment"]
+        analysis: "This shows academic detachment, finding prestige in reference books instead of addressing real crisis.",
+        themes: ["Academic Detachment", "Prestige", "Escapism"]
+    },
+    {
+        quote: "Sound of a breaking string.",
+        speaker: "– Stage Direction, Act 2 & 4.",
+        analysis: "This sound effect shows the mysterious, poetic end of an era, representing the inevitable collapse of the old way of life.",
+        themes: ["Symbolism", "Fate", "End of Era"]
+    },
+    {
+        quote: "Sound of an axe on cherry trees.",
+        speaker: "– Final moment, Act 4.",
+        analysis: "This final sound shows the brutal reality of change, the practical destruction that follows poetic endings.",
+        themes: ["Reality", "Destruction", "Finality"]
+    },
+    {
+        quote: "\"To Moscow!\"",
+        speaker: "– Ranevsky, Act 4.",
+        analysis: "This shows desperate escapism, running from problems rather than solving them, repeating past mistakes.",
+        themes: ["Escapism", "Repetition", "Failure to Learn"]
+    },
+    {
+        quote: "\"You mustn't cry, little peasant.\"",
+        speaker: "– Ranevsky to Firs, Act 1.",
+        analysis: "This shows condescending aristocracy, offering empty sympathy while perpetuating the system that creates suffering.",
+        themes: ["Condescension", "Empty Sympathy", "Class Division"]
+    },
+    {
+        quote: "\"My dear, kind, faithful Firs.\"",
+        speaker: "– Ranevsky, Act 1.",
+        analysis: "This shows sentimental attachment to servitude, praising loyalty while ignoring the servant's humanity and future.",
+        themes: ["Sentimental Exploitation", "Loyalty", "Humanity"]
     }
 ];
 
